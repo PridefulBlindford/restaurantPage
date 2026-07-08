@@ -345,7 +345,7 @@ breakfast.appendChild(platters);
     starters.appendChild(nachosInfo);
     dinner.appendChild(starters);
     content.appendChild(dinner);
-    
+    return content;
 
 
 
