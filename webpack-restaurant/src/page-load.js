@@ -1,4 +1,4 @@
-let content=document.querySelector("#content");
+let content=document.querySelector("div");
 function pageLoad(){
     
     let mainHeading=document.createElement("h1");

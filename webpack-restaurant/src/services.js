@@ -1,8 +1,8 @@
 function addServicesTab(){
     let content=document.createElement("div");
     let mainHeading=document.createElement("h1");
-    mainHeading.innerText="Serivces";
-    content.appendChild(mainheading);
+    mainHeading.innerText="Services";
+    content.appendChild(mainHeading);
     let servicesInfo=document.createElement("p");
     servicesInfo.innerText="Here are the services that AccessiTable can provide for you, as a customer or a company.";
     let consultHeading=document.createElement("h2");
@@ -20,7 +20,7 @@ function addServicesTab(){
     let deliveryHeading=document.createElement("h2");
     deliveryHeading.innerText="Delivery";
     content.appendChild(deliveryHeading);
-    let deliveryInfo-document.createElement("p");
+    let deliveryInfo=document.createElement("p");
     deliveryInfo.innerText="Want our wonderful food but can't come to our physical location? We can deliver as well in combination with all common delivery platforms. Also, if you are needing delivery due to an accessibility need,we would be willing to give a discount to help it make more accessible for you.";
     content.appendChild(deliveryInfo);
     let pickupHeading=document.createElement("h2");

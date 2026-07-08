@@ -5,25 +5,27 @@ import {addMenuTab} from "./menu.js";
 import {addServicesTab} from "./services.js";
 import {addWorkingTab} from "./working.js";
 function showTab(tabName){
-    let mainContent=document.querySelector("main");
+    let mainContent=document.querySelector(".main-content");
+    console.log(typeof mainContent);
+
     switch(tabName){
         case "menu":
-            mainContent.appendChild(addMenuTab());
+            document.body.appendChild(addMenuTab());
             break;
         case "working=with-us":
-            mainContent.appendChild(addWorkingTab());
+            document.body.appendChild(addWorkingTab());
             break;
         case "accessibility":
-            mainContent.appendChild(addAccessibilityTab());
+            document.body.appendChild(addAccessibilityTab());
             break;
         case "services":
-            mainContent.appendChild(addServicesTab());
+            document.body.appendChild(addServicesTab());
             break;
         case "about":
-            mainContent.appendChild(showAboutTab());
+            document.body.appendChild(showAboutTab());
             break;
-        case default:
-            mainContent.appendChild(pageLoad());
+        default:
+            document.body.appendChild(pageLoad());
             break;
     }
 }
@@ -31,9 +33,8 @@ let tabs=Array.from(document.querySelectorAll("button"));
 tabs.forEach((tab)=>{
     tab.addEventListener("click",()=>{
         let tabContent=document.querySelector("div");
-        tabContent.remove();
+        tabContent.remove;
         showTab(tab.getAttribute("class"));
     });
 
 });
-pageLoad();
