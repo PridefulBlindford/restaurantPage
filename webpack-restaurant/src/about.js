@@ -15,6 +15,7 @@ function showAboutTab(){
     let missionText=document.createElement("p");
     missionText.innerText="The mission of AccessiTable is to be a restaurant that serves disabled people as the people they are by giving them an accessible, welcoming, aand inclusive environment. AccessiTable also seeks to be a restaurant that is built on accessibility from the beginning, and not at the end in order to better serve not just disabled people, but all people, and give them access to the table.";
     content.appendChild(missionText);
+    return content;
 
     
 }

@@ -24,6 +24,6 @@ function addWorkingTab(){
     hriingInfo.innerText="As part of our business, we want our hiring to be accessible as well. We are an employer who values all, and views disability and uniqueness as something good and not something bad. We have made efforts to ensure our of our hring practices,including applying,onboarding,and promotions are accessible,inclusive, and equitable to all of our current and potential employees. If you have any accessibility needs, pelase let us know so we can support you, and we also actively seek out those with disabiltiies to work with us,along with those of other marginalized backgrounds.";
     content.appendChild(hiringInfo);
 
-    
+    return content;
 }
 export{addWorkingTab};

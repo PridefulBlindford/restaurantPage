@@ -1,6 +1,6 @@
-let content=document.querySelector("div");
+
 function pageLoad(){
-    
+let content=document.createElement("div");    
     let mainHeading=document.createElement("h1");
     mainHeading.innerText="Welcome to AccessiTable!";
     content.appendChild(mainHeading);
@@ -13,6 +13,6 @@ function pageLoad(){
     let thirdPara=document.createElement("p");
     thirdPara.innerText="To learn more about us, use the buttons at the top of the page.";
     content.appendChild(thirdPara);
-    
+    return content;
 }
-export{content,pageLoad};
+export{pageLoad};

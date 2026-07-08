@@ -14,5 +14,6 @@ function addAccessibilityTab(){
         accessibilityList.appendChild(listItem);
     });
     content.appendChild(accessibilityList);
+    return content;
 }
 export{addAccessibilityTab};

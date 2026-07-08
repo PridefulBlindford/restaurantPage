@@ -35,5 +35,6 @@ function addServicesTab(){
     let cateringInfo=document.createElement("p");
     cateringInfo.innerText="Need catering for an event that is wonderful and accessible? Contact us to discuss your event and needs and we can help ensure your event is smmoth and accessible along with being serve all who may come. In addition to brining the food, we can also help with making the event more accessible as well.";
     content.appendChild(cateringInfo);
+    return content;
 }
 export{addServicesTab};

@@ -38,3 +38,4 @@ tabs.forEach((tab)=>{
     });
 
 });
+document.body.appendChild(pageLoad());
